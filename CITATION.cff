@@ -1,11 +1,35 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite the accompanying article."
-title: "Quantum-chemical reactivity descriptors add no detectable predictive value to physicochemical descriptors for Helicobacter pylori urease inhibition"
+title: "Incremental value of Koopmans-based reactivity descriptors for Helicobacter pylori urease inhibitor classification under scaffold-based validation"
 abstract: >-
-  Data and code for a controlled comparison of three descriptor blocks — physicochemical/topological, conceptual-DFT global reactivity, and their union — for classifying Helicobacter pylori urease inhibitors, evaluated under random and scaffold-based partitioning.
+  Data and code for a controlled comparison of three descriptor blocks —
+  physicochemical/topological, conceptual-DFT global reactivity, and their
+  union — for classifying Helicobacter pylori urease inhibitors, evaluated
+  under random and scaffold-based partitioning.
 version: 1.0.0
 license: MIT
 authors:
-  - given-names: "[PENDING]"
-    family-names: "[PENDING]"
-    affiliation: "[PENDING]"
+  - given-names: "Natalia"
+    family-names: "Morales"
+    affiliation: "Doctorado en Ingeniería, Facultad de Ciencias de la Ingeniería, Universidad Católica del Maule, Talca, Chile"
+    email: "nmoralesr@ucm.cl"
+  - given-names: "Javier"
+    family-names: "Farías-Abarca"
+    affiliation: "Laboratorio de Bioinformática y Química Computacional, Departamento de Medicina Traslacional, Facultad de Medicina, Universidad Católica del Maule, Talca, Chile"
+  - given-names: "Elizabeth"
+    family-names: "Valdés-Muñoz"
+    affiliation: "Laboratorio de Bioinformática y Química Computacional, Departamento de Medicina Traslacional, Facultad de Medicina, Universidad Católica del Maule, Talca, Chile"
+  - given-names: "Camila A."
+    family-names: "Flores-Morales"
+    affiliation: "Doctorado en Ingeniería, Facultad de Ciencias de la Ingeniería, Universidad Católica del Maule, Talca, Chile"
+  - given-names: "Manuel I."
+    family-names: "Osorio"
+    affiliation: "Computational & Quantum Enzyme Modeling Lab, Facultad de Odontología, Universidad Andrés Bello, Santiago, Chile"
+  - given-names: "Osvaldo"
+    family-names: "Yáñez"
+    affiliation: "Centro de Modelación Ambiental y Dinámica de Sistemas (CEMADIS), Facultad de Ingeniería y Negocios, Universidad de Las Américas, Santiago, Chile"
+    email: "oyanez@udla.cl"
+  - given-names: "Daniel"
+    family-names: "Bustos"
+    affiliation: "Laboratorio de Genómica, Bioinformática y Biosensores Aplicados, Facultad de Medicina, Universidad Católica del Maule, Talca, Chile"
+    email: "dbustos@ucm.cl"
