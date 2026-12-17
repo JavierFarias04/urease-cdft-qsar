@@ -34,8 +34,10 @@ Gaussian 16, and the global reactivity indices derived from the resulting
 frontier orbital eigenvalues through the Koopmans approximation. Energies are
 in hartree. The Gaussian input and output files are not redistributed here;
 `00koopmans_new.xlsx` is the tabulated result, and step 02 re-derives every
-descriptor from the three eigenvalues so the table can be checked without
-them.
+descriptor from the three eigenvalues so the table can be checked without them.
+`scripts/00CDFT_koopmans_v3.py` is a later version of the extraction script: it
+reports the descriptors in eV and the electrophilicity as ω rather than 2ω. The
+frontier orbital eigenvalues agree with the table.
 
 ## Two cautions for reusers
 
