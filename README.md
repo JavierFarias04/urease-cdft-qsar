@@ -1,4 +1,4 @@
-# Quantum-chemical reactivity descriptors add no detectable predictive value for *Helicobacter pylori* urease inhibition
+# Incremental value of Koopmans-based reactivity descriptors for Helicobacter pylori urease inhibitor classification under scaffold-based validation
 
 Data and code to reproduce every number, table and figure in the accompanying
 article.
